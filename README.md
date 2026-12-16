@@ -1,5 +1,5 @@
 # IntroCGExam
-I have done the wrong one out of the four options. I read the thing wrong and instead of adding the last two digits as 1 + 6 I combined them to make 16 and then + 1 to make 17 for some reason in my mind. By the time I realized this there was no time to switch and redo stuff for the actual one I was supposed to do. I don't know what I was thinking
+I have done the wrong one out of the three options. I read the thing wrong and instead of adding the last two digits as 1 + 6 I combined them to make 16 and then + 1 to make 17 for some reason in my mind. By the time I realized this there was no time to switch and redo stuff for the actual one I was supposed to do. I don't know what I was thinking
 
 Ice Reflection
 Texture used online
