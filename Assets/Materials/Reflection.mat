@@ -104,8 +104,8 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _EnvBlend: -0.06
-    - _EnvIntensity: 5.3
+    - _EnvBlend: 0.59
+    - _EnvIntensity: -0.61
     - _EnvironmentReflections: 1
     - _FresnelBoot: -0.57
     - _FresnelPow: 1.37
