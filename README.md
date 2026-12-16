@@ -11,6 +11,19 @@ This is just the basic world reflection shader that allows the ice to be reflect
 
 
 
+Transparency
+
+
+
+<img width="690" height="150" alt="image" src="https://github.com/user-attachments/assets/2577ba1c-6b01-4219-96d4-d6fd6bb90f5c" />
+<img width="830" height="130" alt="image" src="https://github.com/user-attachments/assets/f4fc674e-53ae-4a57-8e73-2b4a3fc75fab" />
+<img width="509" height="382" alt="image" src="https://github.com/user-attachments/assets/f7146d58-8121-4487-9b4c-c0288834e4a2" />
+
+
+
+
+
+To find a good working glass texture was hard to find and none of them worked like I wanted it to that I found. For this I just did what we did in class but then added a time multiplied by speed into a sine node that went from 0-1, then multiplied that by the ending of what we were giving in with the class shader to make it turn from clear to clear with blackness 
 
 
 
@@ -18,8 +31,13 @@ This is just the basic world reflection shader that allows the ice to be reflect
 
 First Half
 
+<img width="348" height="224" alt="image" src="https://github.com/user-attachments/assets/21972fd1-3393-42f4-a33b-05cffcda9b19" />
+<img width="444" height="308" alt="image" src="https://github.com/user-attachments/assets/c0d7a2a1-94bd-4607-8643-2deb4a8d8388" />
 
-For the jumbo tron screen will be using multi uvs from first half of class. This allows it to have a black screen but then an additional uv with layered people ontop of it. This looks like it is showing people that are watching the game with real time reactions and keeps score and all that. 
+
+
+For the jumbotron screen will be using multi uvs from first half of class. This allows it to have a the screen of ice and what is happening. This allows people who are spectating to be able to watch the game more closely and know exactly what is play by play. Added a little scroll speed to it so it moves and follows along what is happening
+
 Second Half 
 
 
