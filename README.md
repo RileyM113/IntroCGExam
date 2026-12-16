@@ -1,6 +1,8 @@
 # IntroCGExam
 Ice Reflection
 Texture used online
+
+
 <img width="713" height="379" alt="image" src="https://github.com/user-attachments/assets/84c29e06-e699-4417-b4a6-867e7d61fc13" />
 <img width="517" height="313" alt="image" src="https://github.com/user-attachments/assets/77cb9a72-058a-4221-9b8c-b156452c6507" />
 
