@@ -1,9 +1,10 @@
 # IntroCGExam
 
 Additional shaders
-
 First Half
 
+
+For the jumbo tron screen will be using multi uvs from first half of class. This allows it to have a black screen but then an additional uv with layered people ontop of it. This looks like it is showing people that are watching the game with real time reactions and keeps score and all that. 
 Second Half 
 
 
